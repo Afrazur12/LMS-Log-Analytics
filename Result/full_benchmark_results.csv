@@ -1,0 +1,13 @@
+Dataset Size,Query Type,Strategy,Execution Time (ms),Planning Time (ms),Scanned Tables
+10655280,Time-based,Normal,589.226,0.09,activity_logs_normal_full
+10655280,Time-based,Range,231.438,0.117,range_full_0_29
+10655280,Time-based,Hash,315.275,0.673,"hash_full_p0, hash_full_p1, hash_full_p2, hash_full_p3"
+10655280,Student-based,Normal,2.273,0.31,activity_logs_normal_full
+10655280,Student-based,Range,6.373,0.669,"range_full_0_29, range_full_30_59, range_full_60_89, range_full_90_plus, range_full_before_start"
+10655280,Student-based,Hash,2.072,0.395,hash_full_p3
+10655280,Combined,Normal,1.56,0.268,activity_logs_normal_full
+10655280,Combined,Range,0.296,0.25,range_full_0_29
+10655280,Combined,Hash,0.95,0.245,hash_full_p3
+10655280,Engagement,Normal,2576.679,0.247,activity_logs_normal_full
+10655280,Engagement,Range,671.149,0.249,range_full_0_29
+10655280,Engagement,Hash,654.643,0.599,"hash_full_p0, hash_full_p1, hash_full_p2, hash_full_p3"

@@ -1,0 +1,4 @@
+Strategy,Total Records,Load Time (seconds),Index Time (seconds),Tablespace
+Normal,10655280,23.897528400004376,17.212277399987215,lms_storage
+Range,10655280,25.414566200008267,17.841203699994367,lms_storage
+Hash,10655280,25.51864760000899,20.127078199991956,lms_storage
